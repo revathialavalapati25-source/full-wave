@@ -1,0 +1,99 @@
+# Full Wave Rectifier using Verilog HDL
+
+## Overview
+
+This project implements a behavioral model of a **Full Wave Rectifier** in Verilog HDL. The design converts both positive and negative input values into positive output values by taking the absolute value of the input signal.
+
+## Features
+
+- Behavioral Verilog implementation
+- Signed 8-bit input
+- Positive rectified output
+- Testbench included
+- Simulation ready
+
+---
+
+## Project Structure
+
+```
+full-wave-rectifier/
+│── README.md
+│── LICENSE
+│── src/
+│   └── full_wave_rectifier.v
+│── testbench/
+│   └── full_wave_rectifier_tb.v
+│── simulation/
+│   ├── waveform.png
+│   └── simulation_output.txt
+```
+
+---
+
+## Working Principle
+
+- Positive input → output remains unchanged.
+- Negative input → output becomes its positive equivalent (absolute value).
+
+| Input | Output |
+|------:|-------:|
+| -50 | 50 |
+| -20 | 20 |
+| -5 | 5 |
+| 0 | 0 |
+| 5 | 5 |
+| 20 | 20 |
+| 50 | 50 |
+
+---
+
+## Simulation
+
+Compile:
+
+```bash
+iverilog -o rectifier src/full_wave_rectifier.v testbench/full_wave_rectifier_tb.v
+```
+
+Run:
+
+```bash
+vvp rectifier
+```
+
+(Optional) Generate a waveform:
+
+```bash
+gtkwave waveform.vcd
+```
+
+---
+
+## Applications
+
+- AC to DC conversion
+- Power supplies
+- Signal processing
+- Measurement systems
+
+---
+
+## Tools Used
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+- ModelSim / Vivado
+
+---
+
+## Future Improvements
+
+- Bridge rectifier model
+- Center-tapped rectifier
+- Ripple filter (capacitor)
+- FPGA demonstration
+
+---
+
